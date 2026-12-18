@@ -14,6 +14,7 @@ dependencies = [
     "pandas>=2.2,<3",
     "pyarrow>=17",
     "matplotlib>=3.9,<4",
+    "numpy>=1.26,<3",
 ]
 
 [project.optional-dependencies]
